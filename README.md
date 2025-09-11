@@ -58,17 +58,23 @@ java -jar build/libs/new_mineSweeper.jar
 new_mineSweeper/
 ├── src/
 │   └── main/
-│       └── java/
-│           ├── MineSweeperMain.java    # 메인 클래스
-│           ├── GameManager.java         # 게임 관리
-│           ├── Cell.java                # 셀 데이터 관리
-│           ├── MineButton.java          # 지뢰 버튼 UI
-│           ├── ButtonsPanel.java        # 게임 보드 패널
-│           ├── InitSetPanel.java        # 초기 설정 패널
-│           ├── GameTimer.java           # 타이머 기능
-│           ├── GameRecord.java          # 기록 데이터
-│           ├── PersonalRecordIO.java    # 기록 저장/불러오기
-│           └── MyRanking.java           # 랭킹 시스템
+│       ├── java/
+│       │   ├── MineSweeperMain.java    # 메인 클래스
+│       │   ├── GameManager.java         # 게임 관리
+│       │   ├── Cell.java                # 셀 데이터 관리
+│       │   ├── MineButton.java          # 지뢰 버튼 UI
+│       │   ├── ButtonsPanel.java        # 게임 보드 패널
+│       │   ├── InitSetPanel.java        # 초기 설정 패널
+│       │   ├── StatusPanel.java         # 상태바 패널
+│       │   ├── GameTimer.java           # 타이머 기능
+│       │   ├── GameRecord.java          # 기록 데이터
+│       │   ├── PersonalRecordIO.java    # 기록 저장/불러오기
+│       │   ├── MyRanking.java           # 개인 랭킹 시스템
+│       │   ├── WorldRanking.java        # 월드 랭킹 데이터
+│       │   └── WorldRankingGUI.java     # 월드 랭킹 UI
+│       └── resources/
+│           ├── fonts/                   # 폰트 파일
+│           └── images/                  # 이미지 리소스
 ├── rankings/                            # 랭킹 데이터 저장 폴더
 ├── build.gradle                         # Gradle 설정 파일
 └── README.md                           # 프로젝트 설명서
@@ -89,7 +95,7 @@ new_mineSweeper/
 
 ## 👨‍💻 개발자
 
-- GitHub: [@jhpark470](https://github.com/jhpark470)
+- GitHub: [@jhpark-coder](https://github.com/jhpark-coder)
 
 ## 🤝 기여하기
 
